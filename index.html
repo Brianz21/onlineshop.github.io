@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrianzStore</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #36c0f0, #1b2c4a);
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 15px 0;
+      background: rgba(0, 0, 0, 0.2);
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .search-bar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #fff;
+      border-radius: 30px;
+      width: 80%;
+      margin: 10px auto;
+      padding: 8px 12px;
+    }
+
+    .search-bar input {
+      border: none;
+      outline: none;
+      flex: 1;
+      padding: 6px;
+      font-size: 14px;
+    }
+
+    .search-bar img {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+    }
+
+    .promo-container {
+      display: flex;
+      justify-content: space-around;
+      margin: 20px 0;
+    }
+
+    .promo-box {
+      background: black;
+      color: white;
+      width: 40%;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .promo-box img {
+      width: 70px;
+      display: block;
+      margin: 10px auto 0;
+    }
+
+    .produk-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      padding: 15px;
+    }
+
+    .produk {
+      background: #2b3e5a;
+      border-radius: 10px;
+      text-align: center;
+      padding: 10px;
+    }
+
+    .produk img {
+      width: 80%;
+      border-radius: 8px;
+    }
+
+    .produk h3 {
+      margin: 5px 0;
+      font-size: 16px;
+    }
+
+    .produk p {
+      margin: 2px 0;
+      font-size: 13px;
+    }
+
+    .produk .harga-lama {
+      text-decoration: line-through;
+      color: #ff6b6b;
+    }
+
+    .produk .harga-baru {
+      font-weight: bold;
+      color: #ffffff;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+      font-size: 12px;
+    }
+
+    footer div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: white;
+    }
+
+    footer i {
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>BRIANZSTORE</header>
+
+  <div class="search-bar">
+    <input type="text" placeholder="Cari produk...">
+    <img src="https://cdn-icons-png.flaticon.com/512/622/622669.png" alt="Cari">
+  </div>
+
+  <div class="promo-container">
+    <div class="promo-box">
+      DISKON<br>50%
+      <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="Diskon">
+    </div>
+    <div class="promo-box">
+      PRODUK<br>TERBARU
+      <img src="https://cdn-icons-png.flaticon.com/512/706/706830.png" alt="Produk Baru">
+    </div>
+  </div>
+
+  <div class="produk-container">
+    <div class="produk">
+      <img src="https://cdn-icons-png.flaticon.com/512/940/940968.png" alt="Hoodie Ori">
+      <h3>Hoodie ori</h3>
+      <p>Hoodie</p>
+      <p class="harga-lama">Rp 150.000</p>
+      <p class="harga-baru">Rp 75.000</p>
+    </div>
+
+    <div class="produk">
+      <img src="https://cdn-icons-png.flaticon.com/512/3106/3106884.png" alt="Hoodie Jos">
+      <h3>Hoodie jos</h3>
+      <p>Hoodie</p>
+      <p class="harga-lama">Rp 150.000</p>
+      <p class="harga-baru">Rp 75.000</p>
+    </div>
+
+    <div class="produk">
+      <img src="https://cdn-icons-png.flaticon.com/512/892/892458.png" alt="Hoodie Ori">
+      <h3>Hoodie ori</h3>
+      <p>Hoodie</p>
+      <p class="harga-lama">Rp 150.000</p>
+      <p class="harga-baru">Rp 75.000</p>
+    </div>
+
+    <div class="produk">
+      <img src="https://cdn-icons-png.flaticon.com/512/960/960110.png" alt="Hoodie Jis">
+      <h3>Hoodie jis</h3>
+      <p>Hoodie</p>
+      <p class="harga-lama">Rp 150.000</p>
+      <p class="harga-baru">Rp 75.000</p>
+    </div>
+  </div>
+
+  <footer>
+    <div><i>🏠</i><span>Beranda</span></div>
+    <div><i>📈</i><span>Trending</span></div>
+    <div><i>🎥</i><span>Live & Video</span></div>
+    <div><i>🔔</i><span>Notifikasi</span></div>
+    <div><i>👤</i><span>Profil Saya</span></div>
+  </footer>
+
+</body>
+</html>
